@@ -1,0 +1,44 @@
+2025-10-06 13:13:06 INFO  pages.BasePage - Contact link clicked
+2025-10-06 13:13:06 INFO  pages.BasePage - Contact link clicked
+2025-10-06 13:13:07 INFO  pages.BasePage - Clicked on Shop link
+2025-10-06 13:13:07 INFO  pages.BasePage - Contact link clicked
+2025-10-06 13:13:07 INFO  pages.BasePage - Contact link clicked
+2025-10-06 13:13:07 INFO  pages.BasePage - Contact link clicked
+2025-10-06 13:13:08 INFO  pages.BasePage - Entered data in Forename field
+2025-10-06 13:13:09 INFO  pages.BasePage - Entered data in Forename field
+2025-10-06 13:13:10 INFO  pages.BasePage - Entered data in Email field
+2025-10-06 13:13:10 INFO  pages.BasePage - Entered data in Forename field
+2025-10-06 13:13:10 INFO  pages.BasePage - Entered data in Forename field
+2025-10-06 13:13:11 INFO  pages.BasePage - Clicked Submit button
+2025-10-06 13:13:12 INFO  pages.BasePage - Entered data in Email field
+2025-10-06 13:13:12 INFO  pages.BasePage - Entered data in Message field
+2025-10-06 13:13:14 INFO  pages.BasePage - Entered data in Email field
+2025-10-06 13:13:14 INFO  pages.BasePage - Entered data in Email field
+2025-10-06 13:13:15 INFO  pages.BasePage - Clicked Submit button
+2025-10-06 13:13:16 INFO  pages.BasePage - Entered data in Message field
+2025-10-06 13:13:18 INFO  pages.BasePage - Entered data in Message field
+2025-10-06 13:13:18 INFO  pages.BasePage - Entered data in Message field
+2025-10-06 13:13:18 INFO  pages.BasePage - Entered data in Forename field
+2025-10-06 13:13:19 INFO  pages.BasePage - Clicked Submit button
+2025-10-06 13:13:20 INFO  pages.BasePage - Product Stuffed Frog selected and price $10.99 is captured
+2025-10-06 13:13:22 INFO  pages.BasePage - Entered data in Email field
+2025-10-06 13:13:22 INFO  pages.BasePage - Clicked Submit button
+2025-10-06 13:13:23 INFO  pages.BasePage - Clicked Submit button
+2025-10-06 13:13:25 INFO  pages.BasePage - Entered data in Message field
+2025-10-06 13:13:28 INFO  pages.BasePage - Product Fluffy Bunny selected and price $9.99 is captured
+2025-10-06 13:13:29 INFO  pages.BasePage - Product Valentine Bear selected and price $14.99 is captured
+2025-10-06 13:13:34 INFO  pages.BasePage - Cart data retrieved
+2025-10-06 13:13:35 INFO  pages.BasePage - Cart data retrieved
+2025-10-06 13:13:35 INFO  pages.BasePage - Cart data retrieved
+2025-10-06 13:13:35 INFO  pages.BasePage - Actual Subtotal matches expected Subtotal
+2025-10-06 13:13:35 INFO  pages.BasePage - Actual Subtotal matches expected Subtotal
+2025-10-06 13:13:35 INFO  pages.BasePage - Actual Subtotal matches expected Subtotal
+2025-10-06 13:13:35 INFO  pages.BasePage - Price on the Cart page matches with the price on the Shop page
+2025-10-06 13:13:35 INFO  pages.BasePage - Price on the Cart page matches with the price on the Shop page
+2025-10-06 13:13:35 INFO  pages.BasePage - Price on the Cart page matches with the price on the Shop page
+2025-10-06 13:13:35 INFO  pages.BasePage - Actual Total amount matches with the expected Total amount
+2025-10-06 13:13:36 INFO  pages.BasePage - Contact link clicked
+2025-10-06 13:13:36 INFO  pages.BasePage - Entered data in Forename field
+2025-10-06 13:13:37 INFO  pages.BasePage - Entered data in Email field
+2025-10-06 13:13:37 INFO  pages.BasePage - Entered data in Message field
+2025-10-06 13:13:37 INFO  pages.BasePage - Clicked Submit button
